@@ -20,7 +20,19 @@
 - Carried out a primary implementation of Cuckoo hashing in FQ-CoDeL
 
 ### Week 3 (14th Oct - 20th Oct)
+- Met with Leslie and discussed the implementation and its feasibility
+- Learned how to compile the Linux kernel and how to insert our FQ-CoDel as a module for testing
+- Wrote a primary implementation and tested it as a module on our wireless interface
+- Spent time debugging the errors in the code(PS: A lot of kernel panics)
 
 ### Week 4 (21st Oct - 27th Oct)
+- Continued with the debugging of code
+- Created test validations for different functions in the code
+- Met with Leslie and discussed setting up a testbed
+- Created a testbed topology using `Linux namespaces` for testing the qdisc
+- Used multiple packet generating tools like `hping3`, `iperf`, `pktgen`
 
 ### Week 5 (28th Oct - 3rd Nov)
+- Continued debugging
+- Setup a VM for testing the qdisc(so that we don't crash our own system)
+- Finally made a working version of the qdisc by resolving the runtime bugs
